@@ -35,7 +35,7 @@ Le Sénégal compte **plus de 50 initiatives eSanté/mSanté** développées par
 | **Cadre juridique vide** | Pas de loi spécifique sur la santé numérique et la protection des données |
 | **Connectivité rurale** | 150ème mondial pour l'accessibilité économique aux TIC |
 
-### Vision de SEN-HSN
+### Vision de WaxtaneSys
 
 Au lieu de remplacer les systèmes existants, SEN-HSN ajoute une **couche d'interopérabilité de gouvernance** qui les fait parler ensemble — aujourd'hui via IPFS et des nœuds distribués, demain via des **datacenters nationaux et régionaux**.
 
